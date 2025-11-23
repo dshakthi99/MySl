@@ -1,0 +1,32 @@
+.editable-field {
+    font-weight: 500;
+    color: #1976d2;
+}
+
+.day-card {
+    background: linear-gradient(135deg, #bbdefb 0%, #ffffff 100%);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(21, 101, 192, 0.1);
+    border: 1px solid rgba(144, 202, 249, 0.3);
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+.day-header {
+    background: linear-gradient(135deg, #90caf9 0%, #bbdefb 100%);
+    padding: 20px 25px;
+    color: #1565c0;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+@media print {
+    body {
+        max-width: 100%;
+        padding: 20px;
+    }
+    .day-card {
+        margin: 15px 0;
+    }
+}
